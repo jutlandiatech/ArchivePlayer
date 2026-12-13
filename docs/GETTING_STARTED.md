@@ -66,8 +66,8 @@ The GitHub Pages site (share page, category map) lives in `site/`; open `site/p/
 
 ## 6. Working on a change
 
-1. Find or add the requirement in [SPECIFICATION.md](../SPECIFICATION.md) or the matching `UI_*_SPEC.md`.
-2. Write the failing test first, named after the requirement/scenario ID (see [TESTING.md](../TESTING.md)).
+1. Find or add the requirement in [specs/SPECIFICATION.md](../specs/SPECIFICATION.md) or the matching `specs/ui/UI_*_SPEC.md`.
+2. Write the failing test first, named after the requirement/scenario ID (see [specs/verification/TESTING.md](../specs/verification/TESTING.md)).
 3. Implement until it passes; run `:core:test`, both flavours' UI tests and `:app:verifyFossDependencies`.
 4. Open a pull request against `main`.
 
@@ -75,9 +75,9 @@ The GitHub Pages site (share page, category map) lives in `site/`; open `site/p/
 
 Nothing in the build depends on an AI tool. If you use one (for example Devin, GitHub Copilot, Claude Code, Cursor or Android Studio's Gemini), these files give it the context it needs:
 
-- `SPECIFICATION.md` and the `UI_*_SPEC.md` files: requirements, scenarios and the element-ID contract the UI tests rely on.
-- `TESTING.md`: how tests are named and run.
-- `DEVELOPMENT_ENVIRONMENT.md`: toolchain versions and known gotchas (e.g. emulator image issues).
+- `specs/SPECIFICATION.md` and `specs/ui/UI_*_SPEC.md`: requirements, scenarios and the element-ID contract the UI tests rely on.
+- `specs/verification/TESTING.md`: how tests are named and run.
+- `specs/verification/DEVELOPMENT_ENVIRONMENT.md`: toolchain versions and known gotchas (e.g. emulator image issues).
 - `ArchivePlayer.code-workspace`: VS Code tasks for the common Gradle commands.
 
 Keep the specification-first workflow: let the agent update the spec and tests before the implementation, and review its changes like any other pull request.

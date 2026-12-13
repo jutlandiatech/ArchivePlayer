@@ -15,7 +15,7 @@
 
 ## Change and verify
 
-Follow the [specification-first workflow](../TESTING.md): identify requirement/acceptance IDs, record failing tests for behavioral changes, implement, rerun and record evidence. Documentation corrections alone do not need invented application red/green tests. Preserve historical evidence and append actual new measurements with dates and environment.
+Follow the [specification-first workflow](../specs/verification/TESTING.md): identify requirement/acceptance IDs, record failing tests for behavioral changes, implement, rerun and record evidence. Documentation corrections alone do not need invented application red/green tests. Preserve historical evidence and append actual new measurements with dates and environment.
 
 Use [getting started](GETTING_STARTED.md) for SDK/JDK setup. Run from the repository root in PowerShell:
 

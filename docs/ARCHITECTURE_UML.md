@@ -259,4 +259,4 @@ No ArchivePlayer application backend is implemented here. GitHub Pages serves st
 
 ## Maintaining the diagrams
 
-Update the relevant view when changing class ownership, storage, service boundaries or flows. Keep requirements in [SPECIFICATION.md](../SPECIFICATION.md), proposed changes in [proposals](proposals/2026-11-13-fullscreen-search-cast.md), and measured results in [TDD_EVIDENCE.md](../TDD_EVIDENCE.md). A diagram does not establish acceptance-test success.
+Update the relevant view when changing class ownership, storage, service boundaries or flows. Keep requirements in [SPECIFICATION.md](../specs/SPECIFICATION.md), proposed changes in [proposals](../specs/proposals/2026-11-13-fullscreen-search-cast.md), and measured results in [TDD_EVIDENCE.md](../specs/verification/TDD_EVIDENCE.md). A diagram does not establish acceptance-test success.

@@ -11,12 +11,12 @@ const documents = [
   ['data', 'Data & integrations', 'docs/DATA_AND_INTEGRATIONS.md', 'Engineering'],
   ['maintenance', 'Maintenance', 'docs/MAINTENANCE.md', 'Development'],
   ['app-links', 'App Links', 'docs/APP_LINKS.md', 'Development'],
-  ['requirements', 'Specification', 'SPECIFICATION.md', 'Reference'],
-  ['testing', 'Testing & traceability', 'TESTING.md', 'Reference'],
-  ['evidence', 'Recorded test evidence', 'TDD_EVIDENCE.md', 'Reference'],
-  ['environment', 'Development environment', 'DEVELOPMENT_ENVIRONMENT.md', 'Reference'],
+  ['requirements', 'Specification', 'specs/SPECIFICATION.md', 'Reference'],
+  ['testing', 'Testing & traceability', 'specs/verification/TESTING.md', 'Reference'],
+  ['evidence', 'Recorded test evidence', 'specs/verification/TDD_EVIDENCE.md', 'Reference'],
+  ['environment', 'Development environment', 'specs/verification/DEVELOPMENT_ENVIRONMENT.md', 'Reference'],
   ...['SHELL','SETUP','HOME','SEARCH','ITEM','PLAYER','LIBRARY','SETTINGS'].map(s =>
-    [`ui-${s.toLowerCase()}`, `UI: ${s[0]+s.slice(1).toLowerCase()}`, `UI_${s}_SPEC.md`, 'UI contracts'])
+    [`ui-${s.toLowerCase()}`, `UI: ${s[0]+s.slice(1).toLowerCase()}`, `specs/ui/UI_${s}_SPEC.md`, 'UI contracts'])
 ];
 if (process.argv.includes('--pdf-input')) {
   const output = path.join(root,'tmp','pdfs');

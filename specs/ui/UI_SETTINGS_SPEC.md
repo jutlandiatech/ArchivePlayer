@@ -1,6 +1,6 @@
 # Settings design and automation contract
 
-Status: **approved v1.0**, 7 November 2026. Implements SPECIFICATION.md R27, R44–R45, R50, R60–R61, R67, R70, R72–R74, R82–R83, R85. Reference: [interactive mockup](design/archiveplayer-mockup.html) → gear icon.
+Status: **approved v1.0**, 7 November 2026. Implements SPECIFICATION.md R27, R44–R45, R50, R60–R61, R67, R70, R72–R74, R82–R83, R85. Reference: [interactive mockup](../../design/archiveplayer-mockup.html) → gear icon.
 
 ## Layout and navigation
 
