@@ -54,7 +54,7 @@ table([['At a glance','Implementation'],['Platform','Android API 26+; Kotlin; Je
 story.append(Spacer(1,18))
 add('Read this summary alongside the offline HTML handbook in docs/index.html. The HTML edition contains the full specifications, test evidence and seven editable UML/architecture diagrams. Markdown remains the maintainable source.','BodyAP')
 add('This document summarizes implementation. Historical test evidence is not a new verification of this checkout.','SmallAP')
-sources([('Documentation index','docs/README.md'),('Agreed requirements','SPECIFICATION.md')])
+sources([('Documentation index','docs/README.md'),('Agreed requirements','specs/SPECIFICATION.md')])
 
 newpage('01 / SYSTEM DESIGN','Architecture and ownership')
 add('The app depends on a platform-independent core. AppViewModel coordinates setup, navigation, library actions, playback and downloads; it is a substantial coordinator rather than a thin adapter.')
@@ -98,7 +98,7 @@ section('Verification discipline','Follow the specification-first workflow for b
 section('What remains device-dependent','Physical Cast handover, removable storage, PiP, Android backup/restore, tablet layouts and performance require validation at the appropriate boundary. Passing JVM tests or an older emulator run does not establish those outcomes.')
 section('Keep the handbook current','Edit the Markdown sources, then run node tools/build-docs.cjs. Regenerate this PDF with tools/export-docs-summary.py using Python with reportlab installed. Inspect the resulting pages and diagrams. Source version, packaged APK version and recorded test version must be checked separately.')
 section('Reference and scope','The sim-warning-app repository informed the source-linked UML and generated-PDF approach. ArchivePlayer adds an offline HTML edition. This concise PDF does not replace the full requirements, UI contracts or test evidence in the handbook.')
-sources([('Getting started','docs/GETTING_STARTED.md'),('Maintenance guide','docs/MAINTENANCE.md'),('Testing strategy','TESTING.md'),('Historical test evidence','TDD_EVIDENCE.md')])
+sources([('Getting started','docs/GETTING_STARTED.md'),('Maintenance guide','docs/MAINTENANCE.md'),('Testing strategy','specs/verification/TESTING.md'),('Historical test evidence','specs/verification/TDD_EVIDENCE.md')])
 
 def frame(c,doc):
     c.setTitle('ArchivePlayer - Documentation Summary')

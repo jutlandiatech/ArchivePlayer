@@ -11,11 +11,11 @@ Open the [HTML handbook](index.html) for a styled navigation view with document 
 | Understand components, classes, flows and deployment | [Architecture and UML](ARCHITECTURE_UML.md) |
 | Understand persistence and external boundaries | [Data and integrations](DATA_AND_INTEGRATIONS.md) |
 | Change and verify the project | [Maintenance guide](MAINTENANCE.md) |
-| Read agreed requirements | [Specification](../SPECIFICATION.md) and root `UI_*_SPEC.md` documents |
-| Find test commands and traceability | [Testing](../TESTING.md) |
-| Inspect recorded outcomes | [TDD evidence](../TDD_EVIDENCE.md) and [evidence format](tdd/README.md) |
+| Read agreed requirements | [Specifications index](../specs/README.md), [Specification](../specs/SPECIFICATION.md) and `specs/ui/UI_*_SPEC.md` |
+| Find test commands and traceability | [Testing](../specs/verification/TESTING.md) |
+| Inspect recorded outcomes | [TDD evidence](../specs/verification/TDD_EVIDENCE.md) and [evidence format](tdd/README.md) |
 | Configure playlist links | [App Links](APP_LINKS.md) |
-| Check historical toolchain observations | [Development environment](../DEVELOPMENT_ENVIRONMENT.md) |
+| Check historical toolchain observations | [Development environment](../specs/verification/DEVELOPMENT_ENVIRONMENT.md) |
 | Inspect design references | [Design assets](../design/README.md) |
 
 The source build declares version `1.0.0` / code `3`; packaged APKs and older test evidence can describe earlier versions. Historical test counts are not a fresh verification of this checkout. Cast receivers, removable storage, PiP, backup, tablet layouts and performance still require the checks described in the testing documents.
